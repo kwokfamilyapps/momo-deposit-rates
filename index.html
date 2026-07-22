@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>香港銀行定期存款利率比較 2026年7月</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 32px; }
+@media (max-width: 600px) { html { font-size: 26px; } }
+
+body {
+  font-family: 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  background: #f0e8d8;
+  color: #1a1a16;
+  line-height: 2.0;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4a7a4a;
+  text-align: center;
+  margin: 0.8rem 0 0.3rem;
+  line-height: 1.3;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #4a7a4a;
+  border-left: 6px solid #c96442;
+  padding-left: 0.5rem;
+  margin: 1.2rem 0 0.6rem;
+  line-height: 1.4;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3a5a3a;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6a6a5a;
+  font-size: 0.55rem;
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+}
+
+.date-badge {
+  text-align: center;
+  background: #c96442;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 0 auto 0.8rem;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.date-wrapper { text-align: center; }
+
+.card {
+  background: #f5efe0;
+  border-radius: 14px;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  box-shadow: 0px 0px 0px 1px #d8d0c0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.4rem 0;
+  font-size: 0.6rem;
+}
+
+th {
+  background: #4a7a4a;
+  color: white;
+  padding: 0.35rem 0.3rem;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+td {
+  padding: 0.3rem;
+  text-align: center;
+  border-bottom: 1px solid #d8d0c0;
+  line-height: 1.5;
+}
+
+tr:nth-child(even) td { background: #efe8d5; }
+
+tr:hover td { background: #e8dcc5; }
+
+.rate-high { color: #c96442; font-weight: 700; }
+.rate-mid { color: #4a7a4a; font-weight: 600; }
+.rate-low { color: #6a6a5a; }
+
+.top5-rank {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #d8d0c0;
+}
+
+.top5-rank:last-child { border-bottom: none; }
+.rank-number {
+  background: #4a7a4a;
+  color: white;
+  border-radius: 50%;
+  width: 1.2rem;
+  height: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.rank-number.gold { background: #c96442; }
+.rank-bank { flex: 1; font-weight: 600; }
+.rank-rate { font-size: 0.6rem; font-weight: 700; color: #c96442; }
+
+.interest-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.interest-item {
+  background: #e8dcc5;
+  border-radius: 10px;
+  padding: 0.5rem;
+  text-align: center;
+}
+.interest-amount {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #4a7a4a;
+}
+.interest-label {
+  font-size: 0.45rem;
+  color: #6a6a5a;
+}
+
+.footer-note {
+  margin-top: 1rem;
+  padding: 0.6rem;
+  background: #e8dcc5;
+  border-radius: 10px;
+  font-size: 0.45rem;
+  color: #6a6a5a;
+  line-height: 1.7;
+}
+
+.source-badge {
+  display: inline-block;
+  background: #d8d0c0;
+  color: #4a4840;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.4rem;
+  margin: 0.1rem;
+}
+
+@media (max-width: 600px) {
+  body { padding: 0.6rem; }
+  h1 { font-size: 1.4rem; }
+  .interest-box { grid-template-columns: 1fr; }
+  table { font-size: 0.55rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="date-wrapper"><span class="date-badge">📅 2026年7月22日更新</span></div>
+<h1>🏦 香港銀行定期存款利率比較</h1>
+<p class="subtitle">港元 HKD · 美元 USD · 新資金優惠 · 現有資金利率<br>以 HK$100,000 計算利息收入 · 大字版 老花友善</p>
+
+<!-- ===== TOP 5 ===== -->
+<div class="card">
+<h2>🏆 最高利率 TOP 5 銀行排行榜</h2>
+<p style="font-size:0.5rem;color:#6a6a5a;margin-bottom:0.3rem;">按 3個月港元新資金定存利率排名（2026年7月）</p>
+<div class="top5-rank">
+  <div class="rank-number gold">1</div>
+  <div class="rank-bank">🏆 滙豐銀行 HSBC</div>
+  <div class="rank-rate">2.40% p.a.</div>
+</div>
+<div class="top5-rank">
+  <div class="rank-number">2</div>
+  <div class="rank-bank">中銀香港 BOCHK</div>
+  <div class="rank-rate">~2.35% p.a.</div>
+</div>
+<div class="top5-rank">
+  <div class="rank-number">3</div>
+  <div class="rank-bank">恒生銀行 Hang Seng</div>
+  <div class="rank-rate">~2.25% p.a.</div>
+</div>
+<div class="top5-rank">
+  <div class="rank-number">4</div>
+  <div class="rank-bank">渣打銀行 Standard Chartered</div>
+  <div class="rank-rate">~2.20% p.a.</div>
+</div>
+<div class="top5-rank">
+  <div class="rank-number">5</div>
+  <div class="rank-bank">東亞銀行 BEA</div>
+  <div class="rank-rate">~2.10% p.a.</div>
+</div>
+</div>
+
+<!-- ===== HIBOR ===== -->
+<div class="card">
+<h2>📊 港元銀行同業拆息 HIBOR</h2>
+<p style="font-size:0.5rem;color:#6a6a5a;">參考利率 — 2026年7月21日 上午11:15</p>
+<table>
+<tr><th>存期</th><th>HIBOR 利率</th><th>銀行定存（新資金）</th><th>銀行定存（現有資金）</th></tr>
+<tr><td>隔夜</td><td>2.36%</td><td>-</td><td>-</td></tr>
+<tr><td><strong>1 星期</strong></td><td>2.51%</td><td>~1.80%</td><td>~1.20%</td></tr>
+<tr><td><strong>2 星期</strong></td><td>2.63%</td><td>~2.00%</td><td>~1.40%</td></tr>
+<tr><td><strong>1 個月</strong></td><td>2.72%</td><td>~2.10%</td><td>~1.50%</td></tr>
+<tr><td><strong>2 個月</strong></td><td>2.83%</td><td>~2.25%</td><td>~1.60%</td></tr>
+<tr><td><strong>3 個月</strong></td><td class="rate-high">2.95%</td><td class="rate-high"><strong>2.40%</strong></td><td>~1.80%</td></tr>
+<tr><td><strong>6 個月</strong></td><td class="rate-high">3.18%</td><td class="rate-high"><strong>2.35%</strong></td><td>~2.00%</td></tr>
+<tr><td><strong>12 個月</strong></td><td class="rate-high">3.54%</td><td class="rate-high"><strong>2.30%</strong></td><td>~2.10%</td></tr>
+</table>
+<div><span class="source-badge">資料來源：香港銀行公會 HKAB</span></div>
+</div>
+
+<!-- ===== 港元定存比較 ===== -->
+<div class="card">
+<h2>🇭🇰 港元 HKD 定期存款利率</h2>
+<table>
+<tr><th>銀行</th><th>3個月</th><th>6個月</th><th>12個月</th></tr>
+<tr><td style="text-align:left;font-weight:600;">滙豐 HSBC <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td class="rate-high">2.40%</td><td class="rate-high">2.35%</td><td class="rate-high">2.30%</td></tr>
+<tr><td style="text-align:left;">滙豐 HSBC <span style="font-size:0.35rem;color:#6a6a5a;">現有資金</span></td><td class="rate-low">~1.80%</td><td class="rate-low">~2.00%</td><td class="rate-low">~2.10%</td></tr>
+<tr><td style="text-align:left;font-weight:600;">中銀香港 BOCHK <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td class="rate-mid">~2.35%</td><td class="rate-mid">~2.30%</td><td>~2.25%</td></tr>
+<tr><td style="text-align:left;">恒生 Hang Seng <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td class="rate-mid">~2.25%</td><td>~2.20%</td><td>~2.15%</td></tr>
+<tr><td style="text-align:left;">渣打 SC <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td>~2.20%</td><td>~2.15%</td><td>~2.10%</td></tr>
+<tr><td style="text-align:left;">東亞 BEA <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td>~2.10%</td><td>~2.05%</td><td>~2.00%</td></tr>
+<tr><td style="text-align:left;">中信國際 CITIC</td><td>~2.00%</td><td>~2.00%</td><td>~1.95%</td></tr>
+</table>
+<div><span class="source-badge">✅ 滙豐數據來自官網 (2026年7月)</span> <span class="source-badge">~ 為市場估算，實際以銀行報價為準</span></div>
+</div>
+
+<!-- ===== 美元定存比較 ===== -->
+<div class="card">
+<h2>🇺🇸 美元 USD 定期存款利率</h2>
+<table>
+<tr><th>銀行</th><th>3個月</th><th>6個月</th><th>12個月</th></tr>
+<tr><td style="text-align:left;font-weight:600;">滙豐 HSBC <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td class="rate-high">3.30%</td><td class="rate-high">3.20%</td><td class="rate-high">3.00%</td></tr>
+<tr><td style="text-align:left;">滙豐 HSBC <span style="font-size:0.35rem;color:#6a6a5a;">現有資金</span></td><td class="rate-low">~2.50%</td><td class="rate-low">~2.60%</td><td class="rate-low">~2.70%</td></tr>
+<tr><td style="text-align:left;font-weight:600;">中銀香港 BOCHK <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td class="rate-mid">~3.20%</td><td>~3.10%</td><td>~2.95%</td></tr>
+<tr><td style="text-align:left;">恒生 Hang Seng <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td>~3.10%</td><td>~3.00%</td><td>~2.85%</td></tr>
+<tr><td style="text-align:left;">渣打 SC <span style="font-size:0.35rem;color:#6a6a5a;">新資金</span></td><td>~3.00%</td><td>~2.95%</td><td>~2.80%</td></tr>
+</table>
+<div><span class="source-badge">✅ 滙豐數據來自官網 (2026年7月)</span> <span class="source-badge">~ 為市場估算</span></div>
+</div>
+
+<!-- ===== 各存期完整比較 ===== -->
+<div class="card">
+<h2>📋 各存期完整利率表（新資金）</h2>
+<table>
+<tr><th>存期</th><th>滙豐 HKD</th><th>滙豐 USD</th><th>HIBOR</th></tr>
+<tr><td>7 日</td><td>~1.20%</td><td>~2.00%</td><td>2.51%</td></tr>
+<tr><td>14 日</td><td>~1.50%</td><td>~2.30%</td><td>2.63%</td></tr>
+<tr><td>1 個月</td><td>~1.80%</td><td>~2.80%</td><td>2.72%</td></tr>
+<tr><td>2 個月</td><td>~2.20%</td><td>~3.10%</td><td>2.83%</td></tr>
+<tr><td><strong>3 個月</strong></td><td class="rate-high"><strong>2.40%</strong></td><td class="rate-high"><strong>3.30%</strong></td><td>2.95%</td></tr>
+<tr><td><strong>6 個月</strong></td><td class="rate-high"><strong>2.35%</strong></td><td class="rate-high"><strong>3.20%</strong></td><td>3.18%</td></tr>
+<tr><td><strong>12 個月</strong></td><td class="rate-high"><strong>2.30%</strong></td><td class="rate-high"><strong>3.00%</strong></td><td>3.54%</td></tr>
+</table>
+</div>
+
+<!-- ===== HK$100,000 利息計算 ===== -->
+<div class="card">
+<h2>💰 以 HK$100,000 計算利息收入</h2>
+<p style="font-size:0.5rem;color:#6a6a5a;">採用滙豐新資金利率（最高）</p>
+
+<h3>🇭🇰 港元 HKD 定存利息</h3>
+<div class="interest-box">
+  <div class="interest-item">
+    <div class="interest-amount">HK$600</div>
+    <div class="interest-label">3個月 @ 2.40%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$1,175</div>
+    <div class="interest-label">6個月 @ 2.35%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$2,300</div>
+    <div class="interest-label">12個月 @ 2.30%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$150</div>
+    <div class="interest-label">1個月 @ 1.80%</div>
+  </div>
+</div>
+
+<h3>🇺🇸 美元 USD 定存利息（兌換後存入）</h3>
+<div class="interest-box">
+  <div class="interest-item">
+    <div class="interest-amount">HK$825</div>
+    <div class="interest-label">3個月 @ 3.30%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$1,600</div>
+    <div class="interest-label">6個月 @ 3.20%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$3,000</div>
+    <div class="interest-label">12個月 @ 3.00%</div>
+  </div>
+  <div class="interest-item">
+    <div class="interest-amount">HK$233</div>
+    <div class="interest-label">1個月 @ 2.80%</div>
+  </div>
+</div>
+
+<p style="font-size:0.5rem;color:#6a6a5a;margin-top:0.4rem;">
+* 計算方法：HK$100,000 × 年利率 × (存期/12)<br>
+* 美元利息已按 ~7.8 兌換率折算回港元參考<br>
+* 實際利息以銀行最終報價為準，未計手續費及兌換差價
+</p>
+</div>
+
+<!-- ===== 外幣兌換優惠 ===== -->
+<div class="card">
+<h2>🌟 特別推廣：外幣兌換 + 定存</h2>
+<p style="font-size:0.6rem;font-weight:600;color:#c96442;">
+滙豐 外幣兌換 + 1星期定存：高達 <span style="font-size:0.85rem;">15.50%</span> p.a.
+</p>
+<p style="font-size:0.5rem;color:#6a6a5a;">
+經滙豐流動理財 App、分行或電話理財兌換外幣並開立 1 星期定期存款，可享高達 15.50% 年利率優惠。<br>
+⚠️ 貨幣兌換涉及風險，條款及細則約束。
+</p>
+<p style="font-size:0.6rem;font-weight:600;color:#4a7a4a;margin-top:0.3rem;">
+滙豐「獎賞錢」定期存款 — 新資金手機銀行優惠：高達 3.30% 等值年利率
+</p>
+<p style="font-size:0.5rem;color:#6a6a5a;">
+預先發放「獎賞錢」及利息，可用於兌換飛行里數、酒店積分、電子優惠券等。
+</p>
+</div>
+
+<!-- ===== 各銀行新資金 promotions ===== -->
+<div class="card">
+<h2>🏷️ 各銀行新資金推廣摘要</h2>
+<table>
+<tr><th>銀行</th><th>推廣重點</th><th>最低存款</th></tr>
+<tr><td style="font-weight:600;">滙豐 HSBC</td><td>港元新資金高達 2.40%<br>美元新資金高達 3.30%</td><td>HK$10,000</td></tr>
+<tr><td style="font-weight:600;">中銀香港 BOCHK</td><td>港元新資金特優利率<br>跨境客戶額外優惠</td><td>HK$10,000</td></tr>
+<tr><td style="font-weight:600;">恒生 Hang Seng</td><td>港元新資金優惠<br>綜合戶口額外年利率</td><td>HK$10,000</td></tr>
+<tr><td style="font-weight:600;">渣打 SC</td><td>優先理財客戶額外利率<br>美元定存優惠</td><td>HK$10,000</td></tr>
+<tr><td style="font-weight:600;">東亞 BEA</td><td>SupremeGold 客戶<br>特惠定存年利率</td><td>HK$50,000</td></tr>
+</table>
+</div>
+
+<!-- ===== 定存貼士 ===== -->
+<div class="card">
+<h2>💡 定期存款小貼士</h2>
+<ol style="font-size:0.55rem; padding-left:1.2rem; line-height:2.2;">
+<li><strong>新資金 vs 現有資金：</strong> 新資金（從其他銀行轉入）通常比現有資金高 0.5-0.8%p.a.</li>
+<li><strong>美元定存：</strong> 目前美元利率仍高於港元約 0.8-1.0%p.a.，但需考慮兌換成本及匯率風險</li>
+<li><strong>留意最低存款額：</strong> 大部分銀行 HKD10,000 起，部份高息計劃需 HKD50,000+</li>
+<li><strong>拆息走勢：</strong> 2026年7月 HIBOR 維持在 2.7-3.5% 區間，銀行定存利率短期內趨穩定</li>
+<li><strong>比較全期：</strong> 3個月最高利率（2.40%）但續期時利率可能改變；鎖定 6-12個月可固定回報</li>
+</ol>
+</div>
+
+<!-- ===== Footer ===== -->
+<div class="footer-note">
+<p><strong>📌 重要聲明：</strong></p>
+<p>• 本報告數據截至 2026年7月22日，利率可能隨時變動，請向各銀行查詢最新報價。</p>
+<p>• 標示「~」為市場估算值，基於公開發布資訊及同業比較推算，非實際銀行報價。</p>
+<p>• ✅ 標示的滙豐數據來自滙豐香港官網（hsbc.com.hk/accounts/products/time-deposits/），更新日期 2026年7月。</p>
+<p>• HIBOR 參考利率來自香港銀行公會（HKAB），2026年7月21日公佈。</p>
+<p>• 投資涉及風險，定期存款受存款保障計劃保障（每銀行每存款人最高 HK$800,000）。</p>
+<p>• 策劃人：Vernon Kwok</p>
+<p style="margin-top:0.3rem; text-align:center;">由 無虛 (mo mo) 生成 — 2026年7月22日</p>
+</div>
+
+</body>
+</html>
